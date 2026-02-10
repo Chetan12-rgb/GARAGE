@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">SS Garage Management System</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <a href="index.html">Dashboard</a>
+        <a href="employee.html">Employees</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="salary.html">Salary</a>
+        <a href="job.html">Job Card</a>
+        <a href="bill.html">Bills</a>
+    </div>
+
+    <div class="main">
+        <div class="page-title">Add Employee</div>
+
+        <div class="form-card">
+            <input placeholder="Name" id="name">
+            <input placeholder="Phone" id="phone">
+            <input placeholder="Role" id="role">
+            <input placeholder="Daily Wage" id="wage">
+            <input type="date" id="join_date">
+            <select id="status">
+                <option>Active</option>
+                <option>Inactive</option>
+            </select>
+
+            <button onclick="addEmployee()">Save Employee</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="employee.js"></script>
+</body>
+</html>

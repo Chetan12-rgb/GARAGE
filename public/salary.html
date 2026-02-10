@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">SS Garage Management System</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <a href="index.html">Dashboard</a>
+        <a href="employee.html">Employees</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="salary.html">Salary</a>
+        <a href="job.html">Job Card</a>
+        <a href="bill.html">Bills</a>
+    </div>
+
+    <div class="main">
+
+        <h2 class="page-title">Salary Calculator</h2>
+
+        <!-- Selection Card -->
+        <div class="card">
+            <select id="employeeSelect" class="input"></select>
+            <button onclick="getSalary()" class="btn-primary">Calculate Salary</button>
+        </div>
+
+        <!-- Salary Result Card -->
+        <div id="salaryCard" class="salary-card hidden">
+            <h3>Salary Summary</h3>
+
+            <div class="salary-grid">
+                <div>
+                    <span>Name</span>
+                    <strong id="empName"></strong>
+                </div>
+
+                <div>
+                    <span>Daily Wage</span>
+                    <strong>₹ <span id="wage"></span></strong>
+                </div>
+
+                <div>
+                    <span>Present Days</span>
+                    <strong><span id="days"></span></strong>
+                </div>
+
+                <div class="salary-total">
+                    <span>Total Salary</span>
+                    <strong>₹ <span id="total"></span></strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="salary.js"></script>
+</body>
+</html>

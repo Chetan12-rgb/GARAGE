@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">SS Garage Management System</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <a href="index.html">Dashboard</a>
+        <a href="employee.html">Employees</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="salary.html">Salary</a>
+        <a href="job.html">Job Card</a>
+        <a href="bill.html">Bills</a>
+    </div>
+
+    <div class="main">
+
+        <div class="page-title">Create Job Card</div>
+
+        <div class="form-card">
+
+            <h3>Customer</h3>
+            <input placeholder="Customer Name" id="cust_name">
+            <input placeholder="Phone" id="cust_phone">
+            <button onclick="saveCustomer()">Save Customer</button>
+
+            <h3>Vehicle</h3>
+            <input placeholder="Customer ID" id="cust_id">
+            <input placeholder="Car Model" id="car_model">
+            <input placeholder="Car Number" id="car_number">
+            <button onclick="saveVehicle()">Save Vehicle</button>
+
+            <h3>Job Details</h3>
+            <input placeholder="Vehicle ID" id="veh_id">
+            <textarea placeholder="Problem" id="problem"></textarea>
+            <textarea placeholder="Work Done" id="work_done"></textarea>

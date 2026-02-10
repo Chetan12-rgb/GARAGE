@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Garage Bill</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">SS Garage Management System</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <a href="index.html">Dashboard</a>
+        <a href="employee.html">Employees</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="salary.html">Salary</a>
+        <a href="job.html">Job Card</a>
+        <a href="bill.html">Bills</a>
+    </div>
+
+    <div class="main">
+
+        <div class="bill-container">
+
+            <!-- HEADER -->
+            <div class="bill-header">
+                <div>
+                    <h2>SS / Yadav Garage</h2>
+                    <p>Auto Service & Repair</p>
+                </div>
+                <div>
+                    <p><strong>Date:</strong> <span id="date"></span></p>
+                    <p><strong>Bill No:</strong> <span id="billNo">#AUTO</span></p>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- CUSTOMER -->
+            <p><strong>Customer:</strong> <span id="cust"></span></p>
+            <p><strong>Vehicle No:</strong> <span id="vehicle"></span></p>
+
+            <!-- ITEMS -->
+            <table class="bill-table">
+                <thead>
+                    <tr>
+                        <th>Sr</th>
+                        <th>Description</th>
+                        <th>Qty</th>
+                        <th>Amount (₹)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td id="work"></td>
+                        <td>1</td>
+                        <td id="labor"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="bill-total">
+                Total: ₹ <span id="total"></span>
+            </div>
+
+            <p style="margin-top:40px;">Signature: ____________________</p>
+
+        </div>
+
+        <button onclick="window.print()" class="btn-primary">Print Bill</button>
+
+    </div>
+
+</div>
+
+<script src="bill.js"></script>
+</body>
+</html>

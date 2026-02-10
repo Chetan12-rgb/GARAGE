@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">SS Garage Management System</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <a href="index.html">Dashboard</a>
+        <a href="employee.html">Employees</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="salary.html">Salary</a>
+        <a href="job.html">Job Card</a>
+        <a href="bill.html">Bills</a>
+    </div>
+
+    <div class="main">
+
+        <h2 class="page-title">Attendance</h2>
+
+        <div class="attendance-card">
+
+          <div class="attendance-header">
+            <h3>Mark Today's Attendance</h3>
+            <span id="todayDate"></span>
+          </div>
+
+          <table class="attendance-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Present</th>
+                <th>Absent</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceList"></tbody>
+          </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="attendance.js"></script>
+</body>
+</html>
+
